@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Services</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="service-container">
+
+        <!-- Breadcrumb Navigation -->
+
+<div class="breadcrumb">
+
+    <a href="home.html">
+        <i>🏠</i> Home
+    </a>
+
+    <span>›</span>
+
+    <span class="current-page">Our Services</span>
+
+</div>
+
+        <!-- Heading Section -->
+
+        <div class="service-heading">
+
+            <h1>🚆 OUR SERVICES</h1>
+
+            <h2>Making Your Journey Easier</h2>
+
+            <p>
+                Welcome to Railway Reservation System.
+                We provide fast, secure and convenient
+                railway reservation services for passengers.
+            </p>
+
+        </div>
+
+
+        <!-- Search Section -->
+
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="serviceSearch"
+                placeholder="🔍 Search Services..."
+                onkeyup="searchService()">
+
+        </div>
+
+
+        <!-- Services Cards -->
+
+        <div class="service-box">
+
+
+            <!-- Service 1 -->
+
+            <div class="service-card">
+
+                <div class="icon">🎟️</div>
+
+                <h3>Ticket Booking</h3>
+
+                <p>
+                    Book your train tickets online easily
+                    and quickly without standing in long queues.
+                </p>
+
+                <button onclick="showService('booking')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- Service 2 -->
+
+            <div class="service-card">
+
+                <div class="icon">🚉</div>
+
+                <h3>Train Schedule</h3>
+
+                <p>
+                    Check train timings, routes, departure
+                    and arrival information.
+                </p>
+
+                <button onclick="showService('schedule')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- Service 3 -->
+
+            <div class="service-card">
+
+                <div class="icon">💺</div>
+
+                <h3>Seat Availability</h3>
+
+                <p>
+                    Check available seats before booking
+                    your railway ticket.
+                </p>
+
+                <button onclick="showService('seat')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- Service 4 -->
+
+            <div class="service-card">
+
+                <div class="icon">❌</div>
+
+                <h3>Ticket Cancellation</h3>
+
+                <p>
+                    Cancel your booked tickets easily
+                    and manage your reservations.
+                </p>
+
+                <button onclick="showService('cancellation')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- Service 5 -->
+
+            <div class="service-card">
+
+                <div class="icon">💰</div>
+
+                <h3>Fare Enquiry</h3>
+
+                <p>
+                    Check ticket prices and get
+                    railway fare information.
+                </p>
+
+                <button onclick="showService('fare')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+            <!-- Service 6 -->
+
+            <div class="service-card">
+
+                <div class="icon">📋</div>
+
+                <h3>PNR Status</h3>
+
+                <p>
+                    Check your booking status and
+                    ticket confirmation details.
+                </p>
+
+                <button onclick="showService('pnr')">
+                    Learn More
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+    <!-- Learn More Popup -->
+
+    <div id="servicePopup" class="modal-box">
+
+        <div class="modal-content">
+
+            <span onclick="closeService()" class="close">
+                &times;
+            </span>
+
+            <h2 id="serviceTitle"></h2>
+
+            <p id="serviceDescription"></p>
+
+            <button onclick="closeService()">
+                Close
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

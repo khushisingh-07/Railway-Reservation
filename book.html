@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Ticket</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="book-page">
+  
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">🚆 RailBook</a>
+
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="book.html">Book Ticket</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="Railway Resevation system">
+    
+</div>
+
+<div class="container mt-4">
+  <div class="card p-4 shadow">
+    <h3>Book Ticket</h3>
+
+
+    <form id="form">
+      <input type="text" id="name" class="form-control mb-2" placeholder="Name" required>
+      <input type="email" id="email" class="form-control mb-2" placeholder="Email" required>
+      <input type="text" id="from" class="form-control mb-2" placeholder="From" required>
+      <input type="text" id="to" class="form-control mb-2" placeholder="To" required>
+      <input type="date" id="date" class="form-control mb-2" required>
+
+      <select id="class" class="form-control mb-2">
+        <option>General</option>
+        <option>Sleeper</option>
+        <option>AC</option>
+      </select>
+
+      <button class="btn btn-primary w-100">Book Ticket</button>
+    </form>
+  </div>
+
+  <div class="card p-4 mt-4 shadow">
+    <h4>Booked Tickets</h4>
+    <table class="table table-bordered mt-3">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>From</th>
+          <th>To</th>
+          <th>Date</th>
+          <th>Class</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+</div>
+</div>
+</div>
+
+<div class="card p-4 shadow mb-4">
+  <h4>Search Trains</h4>
+
+  <div class="row">
+    <div class="col-md-4 mb-2">
+      <input type="text" id="searchFrom" class="form-control" placeholder="From">
+    </div>
+    <div class="col-md-4 mb-2">
+      <input type="text" id="searchTo" class="form-control" placeholder="To">
+    </div>
+    <div class="col-md-4 mb-2">
+      <button onclick="searchTrains()" class="btn btn-warning w-100">
+        Search
+      </button>
+    </div>
+  </div>
+</div>
+<div class="card p-4 shadow mb-4">
+  <h4>Available Trains</h4>
+  <div id="trainResults"></div>
+</div> 
+<script src="script.js"></script>
+</body>
+</html>
